@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EMTAG | Rines Premium</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+/* RESET */
+*{ margin:0; padding:0; box-sizing:border-box; }
+
+body{
+    font-family:'Montserrat',sans-serif;
+    background:#000;
+    color:#fff;
+    overflow:hidden;
+}
+
+/* VIDEO */
+.video-bg{
+    position:fixed;
+    width:100%;
+    height:100%;
+    z-index:-2;
+}
+
+.video-bg video{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    filter: brightness(0.35) contrast(1.1);
+}
+
+/* OVERLAY */
+.overlay{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.4), rgba(0,0,0,0.95));
+    z-index:-1;
+}
+
+/* CONTENEDOR */
+.container{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+/* CARD */
+.card{
+    width:100%;
+    max-width:400px;
+    text-align:center;
+    padding:30px 20px;
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.15);
+    border-radius:20px;
+    backdrop-filter: blur(14px);
+    box-shadow:0 10px 40px rgba(0,0,0,0.7);
+}
+
+/* LOGO */
+.logo{
+    width:150px;
+    margin-bottom:10px;
+}
+
+/* TITULO */
+h1{
+    font-size:16px;
+    letter-spacing:2px;
+    margin-bottom:15px;
+    color:#ddd;
+}
+
+/* CARRUSEL */
+.carousel{
+    overflow:hidden;
+    width:100%;
+    margin-bottom:15px;
+}
+
+.carousel-track{
+    display:flex;
+    gap:25px;
+    animation:scroll 18s linear infinite;
+}
+
+.carousel:hover .carousel-track{
+    animation-play-state: paused;
+}
+
+.carousel img{
+    height:30px;
+    opacity:0.8;
+}
+
+@keyframes scroll{
+    0%{ transform:translateX(0); }
+    100%{ transform:translateX(-50%); }
+}
+
+/* BOTONES */
+.premium-btn{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:8px;
+    margin:10px 0;
+    padding:12px;
+    border-radius:8px;
+    font-weight:600;
+    font-size:13px;
+    text-transform:uppercase;
+    background: rgba(255,255,255,0.05);
+    color:#FDDD03;
+    border:1px solid rgba(253,221,3,0.4);
+    text-decoration:none;
+    position:relative;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.premium-btn::before{
+    content:'';
+    position:absolute;
+    top:0;
+    left:-80%;
+    width:60%;
+    height:100%;
+    background:linear-gradient(120deg, transparent, rgba(253,221,3,0.35), transparent);
+    transform:skewX(-25deg);
+    transition:.6s;
+}
+
+.premium-btn:hover::before{ left:130%; }
+
+.premium-btn:hover{
+    background:rgba(253,221,3,0.15);
+    color:#fff;
+    transform:translateY(-2px);
+}
+
+/* BOTON ML */
+.ml-btn{
+    animation:pulseGlow 2.2s infinite;
+}
+
+@keyframes pulseGlow{
+    0%{ box-shadow:0 0 6px rgba(253,221,3,0.2); }
+    50%{ box-shadow:0 0 18px rgba(253,221,3,0.6); }
+    100%{ box-shadow:0 0 6px rgba(253,221,3,0.2); }
+}
+
+/* LOGO ML */
+.ml-logo{
+    width:140px;
+    margin:12px auto 0;
+    display:block;
+    opacity:0.95;
+}
+
+/* MAPA */
+.map{
+    margin-top:15px;
+    border-radius:12px;
+    overflow:hidden;
+}
+
+/* REDES */
+.social-icons{
+    margin-top:20px;
+}
+
+.social-icons a{
+    color:#fff;
+    margin:0 10px;
+    font-size:18px;
+    transition:.3s;
+}
+
+.social-icons a:hover{
+    color:#FDDD03;
+    transform:scale(1.2);
+}
+
+/* FOOTER */
+.footer{
+    margin-top:15px;
+    font-size:11px;
+    color:#aaa;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="video-bg">
+<video autoplay muted loop playsinline>
+<source src="https://emtag.com.mx/images/rines-hero.mp4" type="video/mp4">
+</video>
+</div>
+
+<div class="overlay"></div>
+
+<div class="container">
+<div class="card">
+
+<img src="https://emtag.com.mx/images/logo.svg" class="logo">
+
+<h1>RINES PREMIUM</h1>
+
+<div class="carousel">
+<div class="carousel-track">
+<img src="https://emtag.com.mx/images/logos-01.svg">
+<img src="https://emtag.com.mx/images/logos-02.svg">
+<img src="https://emtag.com.mx/images/logos-03.svg">
+<img src="https://emtag.com.mx/images/logos-04.svg">
+<img src="https://emtag.com.mx/images/logos-05.svg">
+<img src="https://emtag.com.mx/images/logos-01.svg">
+<img src="https://emtag.com.mx/images/logos-02.svg">
+<img src="https://emtag.com.mx/images/logos-03.svg">
+<img src="https://emtag.com.mx/images/logos-04.svg">
+<img src="https://emtag.com.mx/images/logos-05.svg">
+</div>
+</div>
+
+<a href="https://wa.me/525580578240" class="premium-btn">
+<i class="fab fa-whatsapp"></i> WhatsApp
+</a>
+
+<a href="https://wa.me/525575636710" class="premium-btn">
+<i class="fab fa-whatsapp"></i> Reparación de rines profesional
+</a>
+
+<a href="tel:+525593081634" class="premium-btn">
+<i class="fas fa-phone"></i> Llamar
+</a>
+
+<a href="https://www.google.com/maps?q=Casa+del+Obrero+Mundial+246,+Piedad+Narvarte,+CDMX" target="_blank" class="premium-btn">
+<i class="fas fa-map-marker-alt"></i> Ubicación
+</a>
+
+<a href="#" onclick="getDirections()" class="premium-btn">
+<i class="fas fa-route"></i> Cómo llegar
+</a>
+
+<a href="https://emtag.com.mx" class="premium-btn">
+<i class="fas fa-globe"></i> Sitio Web
+</a>
+
+<a href="https://listado.mercadolibre.com.mx/_CustId_2585980645"
+target="_blank"
+class="premium-btn ml-btn">
+<i class="fas fa-store"></i> Mercado Libre
+</a>
+
+<!-- LOGO ML -->
+<img src="https://emtag.com.mx/images/logos/logo-mercado-libre.png" class="ml-logo">
+
+<!-- MAPA ACTUALIZADO -->
+<div class="map">
+<iframe 
+src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d940.812802907832!2d-99.16192593039248!3d19.40154896381552!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1ff114440d0d1%3A0x7afb772cced0682b!2sPaola%2C%20Casa%20del%20Obrero%20Mundial%20246-local%202%2C%20Piedad%20Narvarte%2C%20Benito%20Ju%C3%A1rez%2C%2003100%20Ciudad%20de%20M%C3%A9xico%2C%20CDMX%2C%20M%C3%A9xico!5e0!3m2!1ses-419!2sus!4v1775174830487!5m2!1ses-419!2sus"
+width="100%" 
+height="180" 
+style="border:0;" 
+allowfullscreen="" 
+loading="lazy" 
+referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+</div>
+
+<div class="social-icons">
+<a href="#"><i class="fab fa-facebook-f"></i></a>
+<a href="#"><i class="fab fa-instagram"></i></a>
+</div>
+
+<div class="footer">
+EMTAG © High Performance
+</div>
+
+</div>
+</div>
+
+<script>
+function getDirections(){
+    const destino = "19.401523,-99.163816";
+
+    if(navigator.geolocation){
+        navigator.geolocation.getCurrentPosition(
+            function(position){
+                const lat = position.coords.latitude;
+                const lng = position.coords.longitude;
+                window.open(`https://www.google.com/maps/dir/${lat},${lng}/${destino}`, '_blank');
+            },
+            function(){
+                window.open(`https://www.google.com/maps?q=Casa+del+Obrero+Mundial+246,+CDMX`, '_blank');
+            }
+        );
+    } else {
+        window.open(`https://www.google.com/maps?q=Casa+del+Obrero+Mundial+246,+CDMX`, '_blank');
+    }
+}
+</script>
+
+</body>
+</html>
